@@ -1,0 +1,17 @@
+# Web
+fastapi==0.168.1
+uvicorn==0.57.0
+itsdangerous==2.2.0      # SessionMiddleware
+python-dotenv==1.2.4
+tzdata==2026.6           # múi giờ Việt Nam trên Windows
+
+# Cơ sở dữ liệu và schema
+SQLAlchemy==2.1.10
+pydantic==2.14.4
+PyMySQL==1.2.4
+cryptography==51.0.1     # xác thực của MySQL 8
+bcrypt==5.1.0            # băm mật khẩu
+
+# Kiểm thử
+pytest==9.2.0
+httpx2==2.18.1           # TestClient
